@@ -6,6 +6,8 @@ Java es un lenguaje cuyo código fuente (`.java`) se compila normalmente a bytec
 ```text
 HelpDesk.java → javac → archivos .class → JVM → servidor HTTP
 ```
+El lenguaje de programación java es orientado a bjetos.
+
 
 El JDK incluye el compilador `javac`, el lanzador `java` y las herramientas y bibliotecas necesarias. La JVM es el entorno de ejecución del bytecode. Un entorno que solo permite ejecutar Java no necesariamente incluye el compilador.
 
