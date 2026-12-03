@@ -6,6 +6,7 @@ import java.io.*;
 import java.util.*;
 
 public class HelpDesk {
+
     record Ticket(String id, String title, String description, String priority, String status) {}
     static final Path DATA = Path.of("data", "tickets.tsv");
     static final Path WEB = Path.of("src/main/resources/web");
@@ -13,6 +14,9 @@ public class HelpDesk {
     static final Set<String> priorities = Set.of("Baja", "Media", "Alta");
     static final Set<String> statuses = Set.of("Abierta", "En curso", "Resuelta");
     public static void main(String[] args) throws IOException {
+        System.out.println("Esta es la nueva función");
+        int n1 = 5;
+        System.out.println("La nueva función imprime 'n1' -> " + n1);
         load();
         HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", 8080), 0);
         server.createContext("/api/tickets", HelpDesk::api);
